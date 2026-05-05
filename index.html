@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Jamil Uddin | Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin: 10px 0 0;
+            color: #bdc3c7;
+        }
+        nav {
+            background-color: var(--secondary-color);
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .contact-links a {
+            display: inline-block;
+            margin-right: 15px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Md. Jamil Uddin</h1>
+        <p>Lecturer in CSE & Computer Vision Researcher</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience & Education</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Welcome! I’m Jamil, a research enthusiast passionate about exploring the fields of Medical Image Analysis, Computer Vision, Machine Learning, and Neural Networks. I am currently serving as a Lecturer in the Department of Computer Science and Engineering at East Delta University.</p>
+            <p>I am actively seeking Ph.D. opportunities in Computer Science to further my research and contribute to groundbreaking advancements in computational health and AI.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience & Education</h2>
+            <h3>Experience</h3>
+            <ul>
+                <li><strong>Lecturer, Department of Computer Science and Engineering</strong><br>
+                <em>East Delta University (EDU) | May 2023 - Present</em></li>
+            </ul>
+            
+            <h3>Education</h3>
+            <ul>
+                <li><strong>B.Sc. in Computer Science and Engineering</strong><br>
+                <em>Rajshahi University of Engineering and Technology (RUET)</em></li>
+                <li><strong>H.S.C & S.S.C</strong><br>
+                <em>Faujdarhat Cadet College</em></li>
+            </ul>
+        </section>
+
+        <section id="research">
+            <h2>Research & Publications</h2>
+            <p><strong>Research Interests:</strong> Medical Image Analysis, Computer Vision, Deep Learning, Machine Learning.</p>
+            <h3>Selected Publications</h3>
+            <ul>
+                <li><strong>COV19X-Net: A Convolutional Neural Network-based method for classifying COVID-19 in chest X-ray images</strong><br>
+                <em>M.J. Uddin, M.M.J. Kabir</em> (26th International Conference on Computer and Information Technology, 2023)</li>
+                <li><strong>An Ensemble Deep Learning Framework for Two-Stage Diabetic Retinopathy Diagnosis and Severity Screening</strong><br>
+                <em>A. Noorim, R.N. Jahan, M.S. Al Ahsan, S. Adhikary, M.J. Uddin</em></li>
+                <li><strong>License Plate Detection and Recognition for Bangladeshi Vehicles</strong><br>
+                <em>S. Rahman, M.S. Al Ahsan, S. Adhikary, M.J. Uddin</em></li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <p>Feel free to reach out to me for research collaborations or academic inquiries.</p>
+            <ul>
+                <li><strong>Phone:</strong> +880 1793621987</li>
+                <li><strong>Email:</strong> <a href="mailto:2914jamiluddin@gmail.com">2914jamiluddin@gmail.com</a> | <a href="mailto:jamil.u@eastdelta.edu.bd">jamil.u@eastdelta.edu.bd</a></li>
+            </ul>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/md-jamil-uddin-559b761a6/" target="_blank">LinkedIn</a>
+                <a href="https://scholar.google.com/citations?hl=en&user=cx0xWvkAAAAJ" target="_blank">Google Scholar</a>
+                <a href="https://github.com/Jamil2914" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Md. Jamil Uddin. Hosted on GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
